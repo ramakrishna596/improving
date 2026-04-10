@@ -1,0 +1,23 @@
+.sidebar-img {
+    width: 100%;
+    height: auto;
+}
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #e3f2fd;
+    border-right: 1px solid #cbd5e1;
+}
+
+.sidebar-nav .nav-link {
+    background: transparent !important;
+    color: #1f2937;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+.sidebar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+}
